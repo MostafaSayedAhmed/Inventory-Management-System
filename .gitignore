@@ -1,0 +1,26 @@
+# Python byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Build artefacts
+build/
+dist/
+*.spec
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local SQLite database, created on first launch
+database/inventory.db

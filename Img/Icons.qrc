@@ -1,0 +1,17 @@
+<RCC>
+  <qresource prefix="Dashboard">
+    <file>RemoveIcon.png</file>
+    <file>EmployeesIcon.png</file>
+    <file>ReportsIcon.png</file>
+    <file>OrdersIcon.png</file>
+    <file>AddIcon.png</file>
+    <file>ProductsIcon.png</file>
+    <file>HomeIcon.png</file>
+  </qresource>
+  <qresource prefix="ProfilePics">
+    <file>Profiles/profileDefault.png</file>
+    <file>Profiles/MS.png</file>
+    <file>profileDefault.png</file>
+    <file>ProfileDefault.svg</file>
+  </qresource>
+</RCC>
